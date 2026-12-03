@@ -3,13 +3,13 @@
   "tools": {
     "Icarus Verilog": "Icarus Verilog version 14.0 (devel) (s20221226-554-g25a84d5cf)",
     "Verilator": "Verilator 5.032 2025-01-01 rev (Debian 5.032-1)",
-    "ferrooxide": "ferrooxide 0.1.0 (49a31d6)"
+    "ferrooxide": "ferrooxide 0.1.0 (ab2db8b)"
   },
   "rows": [
     {
       "simulator": "digsim native (functional)",
-      "build_s": 0.03855039799964288,
-      "run_s": 1.64369712700136,
+      "build_s": 0.04132253199350089,
+      "run_s": 1.6864962909603491,
       "cycles": 86750,
       "exit_code": 0,
       "passed": true,
@@ -19,8 +19,8 @@
     },
     {
       "simulator": "digsim native (gates)",
-      "build_s": 0.17314933099987684,
-      "run_s": 3.4338023599993903,
+      "build_s": 0.21747965004760772,
+      "run_s": 3.5795541199622676,
       "cycles": 86750,
       "exit_code": 0,
       "passed": true,
@@ -30,8 +30,8 @@
     },
     {
       "simulator": "Icarus Verilog (RTL)",
-      "build_s": 0.008627010000054725,
-      "run_s": 2.0797121040013735,
+      "build_s": 0.008066752925515175,
+      "run_s": 1.9739084660541266,
       "cycles": 86750,
       "exit_code": 0,
       "passed": true,
@@ -41,8 +41,8 @@
     },
     {
       "simulator": "ferrooxide (RTL)",
-      "build_s": 0.08600000000000001,
-      "run_s": 0.323,
+      "build_s": 0.085,
+      "run_s": 0.266,
       "cycles": 86750,
       "exit_code": 0,
       "passed": true,
@@ -52,8 +52,8 @@
     },
     {
       "simulator": "Verilator (RTL)",
-      "build_s": 0.048460352001711726,
-      "run_s": 0.08490507500027888,
+      "build_s": 0.051488562021404505,
+      "run_s": 0.07890050194691867,
       "cycles": 86750,
       "exit_code": 0,
       "passed": true,

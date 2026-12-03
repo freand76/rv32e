@@ -6,7 +6,7 @@ simulated by digsim. The test bench, the tests and a reference model are in Pyth
 design decisions and a comparison with other Verilog workflows are in
 [DESIGN.md](DESIGN.md).
 
-It depends on digsim ([digsim-logic-simulator](https://pypi.org/project/digsim-logic-simulator/)
+It depends on digsim ([digsim-engine](https://pypi.org/project/digsim-engine/)
 on PyPI), which `uv` installs with the rest in `.venv`.
 
 ```text
@@ -50,17 +50,17 @@ cycle is that Python code.
 
 | Simulator | Netlist | Build (s) | Run (s) | Cycles/s | vs Icarus Verilog |
 | --- | --- | ---: | ---: | ---: | ---: |
-| digsim 1.11.0, compiled blocks | functional | 0.04 | 1.64 | 52,777 | 1.3x |
-| digsim 1.11.0, compiled blocks | gates | 0.17 | 3.43 | 25,264 | 0.6x |
-| Icarus Verilog 14.0 (devel) | RTL | 0.01 | 2.08 | 41,713 | 1.0x |
-| ferrooxide 0.1.0 (49a31d6) | RTL | 0.09 | 0.32 | 268,576 | 6.4x |
-| Verilator 5.032 | RTL | 0.05 | 0.08 | 1,021,729 | 24.5x |
+| digsim 1.15.0, compiled blocks | functional | 0.04 | 1.69 | 51,438 | 1.2x |
+| digsim 1.15.0, compiled blocks | gates | 0.22 | 3.58 | 24,235 | 0.6x |
+| Icarus Verilog 14.0 (devel) | RTL | 0.01 | 1.97 | 43,948 | 1.0x |
+| ferrooxide 0.1.0 (ab2db8b) | RTL | 0.09 | 0.27 | 326,128 | 7.4x |
+| Verilator 5.032 | RTL | 0.05 | 0.08 | 1,099,486 | 25.0x |
 
 Build is synthesis (from the cache in `build/`) and loading for digsim, compiling for
 Icarus Verilog and Verilator (Verilator's from its cache, a compile from scratch takes about
 7 s). ferrooxide has no separate compile step: one command parses, elaborates, JIT compiles
 and simulates, and its build is the parse, elaboration and JIT time that it reports with
-`--stats`. This project uses digsim 1.11.0, where a digsim Clock
+`--stats`. This project uses digsim 1.15.0, where a digsim Clock
 drives the test bench. Measured on one x86_64 machine, Python 3.15.
 
 ## The memory map
